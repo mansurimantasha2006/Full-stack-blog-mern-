@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Blog</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-code"></i>
+        <h2>FullStack Blog</h2>
+    </div>
+
+    <nav id="navbar">
+
+        <a href="#home">Home</a>
+        <a href="#featured">Featured</a>
+        <a href="#blogs">Blogs</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <div class="header-icons">
+
+        <button id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Learn Full Stack Development</h1>
+
+        <p>
+            Explore HTML, CSS, JavaScript, React,
+            Node.js, Express, MongoDB and many
+            more technologies with practical blogs.
+        </p>
+
+        <a href="#blogs" class="btn">
+            Explore Blogs
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= SEARCH ================= -->
+
+<section class="search-section">
+
+    <h2>Search Your Favourite Blog</h2>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search blog..."
+        >
+
+        <button id="searchBtn">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= CATEGORY ================= -->
+
+<section class="categories">
+
+    <h2>Popular Categories</h2>
+
+    <div class="category-buttons">
+
+        <button class="category active">
+            All
+        </button>
+
+        <button class="category">
+            HTML
+        </button>
+
+        <button class="category">
+            CSS
+        </button>
+
+        <button class="category">
+            JavaScript
+        </button>
+
+        <button class="category">
+            React
+        </button>
+
+        <button class="category">
+            Node JS
+        </button>
+
+        <button class="category">
+            MongoDB
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED BLOG ================= -->
+
+<section class="featured" id="featured">
+
+    <h2 class="section-title">
+        Featured Blog
+    </h2>
+
+    <div class="featured-container">
+
+        <div class="featured-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=900"
+                alt="Featured Blog"
+            >
+
+        </div>
+
+        <div class="featured-content">
+
+            <span class="tag">
+                Web Development
+            </span>
+
+            <h2>
+                Complete Guide to Full Stack Development
+            </h2>
+
+            <p>
+
+                Full Stack Development means creating
+                both frontend and backend of a website.
+                A Full Stack Developer works with HTML,
+                CSS, JavaScript, React, Node.js,
+                Express.js and MongoDB to build modern
+                web applications.
+
+            </p>
+
+            <a href="#" class="btn">
+                Read More
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= BLOG SECTION START ================= -->
+
+<section class="blogs" id="blogs">
+
+    <h2 class="section-title">
+        Latest Blogs
+    </h2>
+
+    <div class="blog-container">
+
+        <!-- Blog 1 -->
+
+        <div class="blog-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700"
+                alt="HTML"
+            >
+
+            <div class="blog-content">
+
+                <span>HTML</span>
+
+                <h3>
+                    HTML Complete Beginner Guide
+                </h3>
+
+                <p>
+
+                    Learn HTML from basic to advanced
+                    with practical examples.
+
+                </p>
+
+                <div class="blog-footer">
+
+                    <button class="read-btn">
+                        Read More
+                    </button>
+
+                    <button class="like-btn">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Blog 2 -->
+
+        <div class="blog-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700"
+                alt="CSS"
+            >
+
+            <div class="blog-content">
+
+                <span>CSS</span>
+
+                <h3>
+                    Modern CSS Design
+                </h3>
+
+                <p>
+
+                    Learn Flexbox, Grid, Animation,
+                    Responsive Design and more.
+
+                </p>
+
+                <div class="blog-footer">
+
+                    <button class="read-btn">
+                        Read More
+                    </button>
+
+                    <button class="like-btn">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Blog 3 -->
+
+        <div class="blog-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=700"
+                alt="JavaScript"
+            >
+
+            <div class="blog-content">
+
+                <span>JavaScript</span>
+
+                <h3>
+                    JavaScript for Beginners
+                </h3>
+
+                <p>
+
+                    Learn variables, functions,
+                    DOM, events and ES6 concepts.
+
+                </p>
+
+                <div class="blog-footer">
+
+                    <button class="read-btn">
+                        Read More
+                    </button>
+
+                    <button class="like-btn">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+                <!-- Blog 4 -->
+
+        <div class="blog-card">
+
+            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=700"
+                alt="React">
+
+            <div class="blog-content">
+
+                <span>React</span>
+
+                <h3>Getting Started with React</h3>
+
+                <p>
+                    Learn components, JSX, props, state
+                    and build interactive user interfaces.
+                </p>
+
+                <div class="blog-footer">
+
+                    <button class="read-btn">
+                        Read More
+                    </button>
+
+                    <button class="like-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Blog 5 -->
+
+        <div class="blog-card">
+
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=700"
+                alt="Node JS">
+
+            <div class="blog-content">
+
+                <span>Node JS</span>
+
+                <h3>Introduction to Node.js</h3>
+
+                <p>
+                    Learn server-side JavaScript,
+                    modules, npm and Express basics.
+                </p>
+
+                <div class="blog-footer">
+
+                    <button class="read-btn">
+                        Read More
+                    </button>
+
+                    <button class="like-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Blog 6 -->
+
+        <div class="blog-card">
+
+            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=700"
+                alt="MongoDB">
+
+            <div class="blog-content">
+
+                <span>MongoDB</span>
+
+                <h3>MongoDB Database Guide</h3>
+
+                <p>
+                    Learn collections, documents,
+                    CRUD operations and database design.
+                </p>
+
+                <div class="blog-footer">
+
+                    <button class="read-btn">
+                        Read More
+                    </button>
+
+                    <button class="like-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about" id="about">
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <h2>About FullStack Blog</h2>
+
+            <p>
+
+                FullStack Blog is a frontend project
+                built using HTML, CSS and JavaScript.
+                It helps beginners learn modern web
+                development through easy tutorials,
+                coding examples and technology articles.
+
+            </p>
+
+            <p>
+
+                Topics include HTML, CSS,
+                JavaScript, React, Node.js,
+                Express and MongoDB.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            placeholder="Email Address"
+            required
+        >
+
+        <textarea
+            rows="6"
+            placeholder="Write your message..."
+            required>
+        </textarea>
+
+        <button type="submit" class="btn">
+
+            Send Message
+
+        </button>
+
+    </form>
+
+</section>
+
+<!-- ================= POPUP ================= -->
+
+<div class="popup" id="popup">
+
+    <div class="popup-content">
+
+        <span id="closePopup">&times;</span>
+
+        <h2>Blog Details</h2>
+
+        <p>
+
+            This is a frontend Full Stack Blog project.
+            Later you can connect it with a backend
+            (Node.js + Express + MongoDB) to store
+            real blog posts.
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- ================= SCROLL TOP ================= -->
+
+<button id="topBtn">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>FullStack Blog</h2>
+
+        <p>
+
+            Learn. Build. Share.
+
+        </p>
+
+        <div class="social-icons">
+
+            <a href="#">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-x-twitter"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-github"></i>
+            </a>
+
+        </div>
+
+        <p class="copyright">
+
+            © 2026 FullStack Blog. All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
